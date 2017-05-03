@@ -11,3 +11,6 @@
         at scala.concurrent.forkjoin.ForkJoinTask.doExec(ForkJoinTask.java:260)
         at scala.concurrent.forkjoin.ForkJoinPool$WorkQueue.runTask(ForkJoinPool.java:1339)
 [info] application - Shutting down connection pool.
+
+The above error was solved by the stackoverflow page link 
+    http://stackoverflow.com/questions/35978910/fatal-exception-mailerclient-play-2-5
